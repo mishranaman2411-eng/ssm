@@ -1,4 +1,4 @@
-export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/ssm";
+﻿export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "/ssm";
 
 export function withBasePath(path: string): string {
   if (!path.startsWith("/") || (BASE_PATH && path.startsWith(`${BASE_PATH}/`))) {
@@ -70,28 +70,28 @@ export interface GalleryItem {
 }
 
 export const SCHOOL_IMAGES = {
-  logo: withBasePath("/images/logo.png"),
-  hero: withBasePath("/images/gallery/gal15.jpg"),
-  aboutHighlight: withBasePath("/images/gallery/gal22.jpg"),
-  footerBanner: withBasePath("/images/footer-banner.png"),
+  logo: withBasePath("/images/logo.webp"),
+  hero: withBasePath("/images/gallery/gal15.webp"),
+  aboutHighlight: withBasePath("/images/gallery/gal22.webp"),
+  footerBanner: withBasePath("/images/footer-banner.webp"),
   campusPreview: [
     {
-      src: withBasePath("/images/gallery/gal15.jpg"),
+      src: withBasePath("/images/gallery/gal15.webp"),
       title: "Montessori Wooden Puzzles & Guides",
       category: "Montessori Materials",
     },
     {
-      src: withBasePath("/images/gallery/gal13.jpg"),
+      src: withBasePath("/images/gallery/gal13.webp"),
       title: "Child-Scaled Prepared Classroom",
       category: "Indoor Montessori Classroom",
     },
     {
-      src: withBasePath("/images/gallery/gal16.jpg"),
+      src: withBasePath("/images/gallery/gal16.webp"),
       title: "Early Numeracy 1–10 Sequencing",
       category: "Montessori Materials",
     },
     {
-      src: withBasePath("/images/gallery/gal11.jpg"),
+      src: withBasePath("/images/gallery/gal11.webp"),
       title: "Basanta Utsav Flower Celebration",
       category: "Cultural Celebrations",
     },
@@ -157,7 +157,7 @@ export const MEGA_MENU_ITEMS: MegaMenuItem[] = [
     label: "Home",
     href: "/",
     tagline: "Where little minds light their own fire.",
-    previewImage: "/images/hero/hero-campus.jpg",
+    previewImage: "/images/hero/hero-campus.webp",
     subLinks: [
       { label: "The Montessori Philosophy", href: "/#philosophy", description: "Four timeless quotes in daily practice." },
       { label: "How Your Child Grows", href: "/#roadmap", description: "Our S-curve Montessori learning path." },
@@ -168,7 +168,7 @@ export const MEGA_MENU_ITEMS: MegaMenuItem[] = [
     label: "About Us",
     href: "/about",
     tagline: "Our prepared environment, guides, and 6 reasons to choose us.",
-    previewImage: "/images/about/debjani-bardhan.jpg",
+    previewImage: "/images/about/debjani-bardhan.webp",
     subLinks: [
       { label: "About the Montessori", href: "/about#montessori", description: "Prepared environment for ages 1.8–6." },
       { label: "The Faces Behind Us", href: "/about#faces", description: "Meet Mrs. Debjani Bardhan & Mrs. Soumita Roy." },
@@ -179,7 +179,7 @@ export const MEGA_MENU_ITEMS: MegaMenuItem[] = [
     label: "Curriculum",
     href: "/curriculum",
     tagline: "Interactive 1.8 to 6 years ruler & five Montessori areas.",
-    previewImage: "/images/gallery/gal3.jpg",
+    previewImage: "/images/gallery/gal3.webp",
     subLinks: [
       { label: "1.8 – 6 Years Milestone Ruler", href: "/curriculum#ruler", description: "Slide along our wooden scale of growth." },
       { label: "Five Montessori Areas", href: "/curriculum#areas", description: "Practical Life, Sensorial, Language, Math & Culture." },
@@ -189,7 +189,7 @@ export const MEGA_MENU_ITEMS: MegaMenuItem[] = [
     label: "Gallery",
     href: "/gallery",
     tagline: "24 candid moments from our sunlit rooms & garden.",
-    previewImage: "/images/gallery/gal5.jpg",
+    previewImage: "/images/gallery/gal5.webp",
     subLinks: [
       { label: "All Campus Photos", href: "/gallery", description: "Explore all 24 photographs." },
       { label: "Classrooms & Materials", href: "/gallery", description: "Hands-on Montessori apparatus in action." },
@@ -199,7 +199,7 @@ export const MEGA_MENU_ITEMS: MegaMenuItem[] = [
     label: "Online Registration",
     href: "/admissions",
     tagline: "A gentle, unhurried welcome for ages 1.8 to 6 years.",
-    previewImage: "/images/gallery/gal2.jpg",
+    previewImage: "/images/gallery/gal2.webp",
     subLinks: [
       { label: "3-Step Admission Roadmap", href: "/admissions#steps", description: "From enquiry to gentle settling-in." },
       { label: "Age Criteria & Documents", href: "/admissions#documents", description: "Everything needed to enroll." },
@@ -209,7 +209,7 @@ export const MEGA_MENU_ITEMS: MegaMenuItem[] = [
     label: "Contact Us",
     href: "/contact",
     tagline: "Visit Bellagio, 369, Rajarhat, Kolkata, WB.",
-    previewImage: "/images/gallery/gal6.jpg",
+    previewImage: "/images/gallery/gal6.webp",
     subLinks: [
       { label: "Make an Enquiry Form", href: "/contact", description: "Send a message or enquire with our Rajarhat team." },
       { label: "Campus Map & Directions", href: "/contact#map", description: "Find us in Rajarhat, Kolkata." },
@@ -347,7 +347,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: "Co-Founder & Montessori Directress",
     bio: "Guided by a deep respect for early childhood, Mrs. Debjani Bardhan shapes the prepared environment at Sunshine Square—ensuring every child ages 1.8 to 6 years feels seen, unhurried, and inspired to explore.",
     focus: "Montessori Pedagogy, Prepared Environment & Child Observation",
-    image: withBasePath("/images/about/debjani-bardhan.jpg"),
+    image: withBasePath("/images/about/debjani-bardhan.webp"),
   },
   {
     id: "soumita-roy",
@@ -355,7 +355,7 @@ export const TEAM_MEMBERS: TeamMember[] = [
     role: "Co-Founder & Early Years Lead",
     bio: "With warmth and attentive care, Mrs. Soumita Roy nurtures the daily rhythm of our classrooms—supporting gentle transitions from home to school, language richness, and joyful social confidence.",
     focus: "Early Years Care, Sensorial Discovery & Parent Partnership",
-    image: withBasePath("/images/about/soumita-roy.jpg"),
+    image: withBasePath("/images/about/soumita-roy.webp"),
   },
 ];
 
@@ -499,30 +499,30 @@ export const MONTESSORI_AREAS: MontessoriArea[] = [
 ];
 
 const RAW_GALLERY_ITEMS: GalleryItem[] = [
-  { id: "gal15", title: "Montessori Wooden Puzzles & Guides", category: "Montessori Materials", caption: "Children working with wooden peg puzzles, geometric solids, and guides.", imagePath: "/images/gallery/gal15.jpg" },
-  { id: "gal13", title: "Prepared Classroom & Child-Scaled Shelves", category: "Indoor Montessori Classroom", caption: "Chalkboards, low shelves, and child-sized tables ready for morning work.", imagePath: "/images/gallery/gal13.jpg" },
-  { id: "gal16", title: "Early Numeracy 1–10 Sequencing", category: "Montessori Materials", caption: "Sequencing number cards 1 to 10 at the red Montessori table.", imagePath: "/images/gallery/gal16.jpg" },
-  { id: "gal22", title: "Morning Circle on Color Wheel Mat", category: "Indoor Montessori Classroom", caption: "Children seated in a circle with guides and abacus shelves behind.", imagePath: "/images/gallery/gal22.jpg" },
-  { id: "gal20", title: "Market Place Practical Life Role-Play", category: "Montessori Materials", caption: "Practicing counting, weighing, and social courtesy at Market Place.", imagePath: "/images/gallery/gal20.jpg" },
-  { id: "gal2", title: "Indoor Activity & Play Room", category: "Indoor Montessori Classroom", caption: "Bright indoor movement studio with playhouse, slide, and crawl tunnel.", imagePath: "/images/gallery/gal2.jpg" },
-  { id: "gal14", title: "Soft Seating & Indoor Discovery", category: "Indoor Montessori Classroom", caption: "Inviting play structures and colorful soft cubes for gross motor play.", imagePath: "/images/gallery/gal14.jpg" },
-  { id: "gal19", title: "Classroom & Play Studio Overview", category: "Indoor Montessori Classroom", caption: "Dual view of our prepared learning shelves and indoor activity zone.", imagePath: "/images/gallery/gal19.jpg" },
-  { id: "gal11", title: "Basanta Utsav Flower Holi", category: "Cultural Celebrations", caption: "Children celebrating spring with joyful marigold flower petals.", imagePath: "/images/gallery/gal11.jpg" },
-  { id: "gal1", title: "Durga Puja Festive Dress-Up", category: "Cultural Celebrations", caption: "Young learners dressed in traditional attire for festive storytelling.", imagePath: "/images/gallery/gal1.jpg" },
-  { id: "gal21", title: "Janmashtami Peacock Headband Circle", category: "Cultural Celebrations", caption: "Children seated on the alphabet mat wearing handmade headbands.", imagePath: "/images/gallery/gal21.jpg" },
-  { id: "gal17", title: "Jungle & Nature Costume Day", category: "Cultural Celebrations", caption: "Creative animal and nature headpieces celebrating wildlife.", imagePath: "/images/gallery/gal17.jpg" },
-  { id: "gal8", title: "Annual Day Stage Presentation", category: "Cultural Celebrations", caption: "Children performing confidently on stage at Annual Day.", imagePath: "/images/gallery/gal8.jpg" },
-  { id: "gal9", title: "Starlight Stage Dance", category: "Cultural Celebrations", caption: "Musical movement with star wands during Annual Day.", imagePath: "/images/gallery/gal9.jpg" },
-  { id: "gal10", title: "Annual Day Dance Ensemble", category: "Cultural Celebrations", caption: "Joyful group choreography on the Annual Day stage.", imagePath: "/images/gallery/gal10.jpg" },
-  { id: "gal23", title: "Teachers' Day Chalkboard Keepsake", category: "Cultural Celebrations", caption: "Handcrafted 'Teachers Are Angels!' keepsake from our families.", imagePath: "/images/gallery/gal23.jpg" },
-  { id: "gal3", title: "Annual Sports Day Track Start", category: "Annual Sports Day", caption: "Young runners lining up under the Sunshine Square Sports banner.", imagePath: "/images/gallery/gal3.jpg" },
-  { id: "gal4", title: "Sprint Race with Guides", category: "Annual Sports Day", caption: "Children sprinting across the field toward encouraging teachers.", imagePath: "/images/gallery/gal4.jpg" },
-  { id: "gal5", title: "Sunflower March Past", category: "Annual Sports Day", caption: "Marching together with handmade sunflower props.", imagePath: "/images/gallery/gal5.jpg" },
-  { id: "gal6", title: "Sports Day Medal Ceremony", category: "Annual Sports Day", caption: "Celebrating effort and sportsmanship on the podium.", imagePath: "/images/gallery/gal6.jpg" },
-  { id: "gal7", title: "Colorful Umbrella Drill Display", category: "Annual Sports Day", caption: "Coordinated outdoor drill with decorated umbrellas.", imagePath: "/images/gallery/gal7.jpg" },
-  { id: "gal18", title: "Pom-Pom Cheer & Warm-Up", category: "Annual Sports Day", caption: "Energetic warm-up routine on the sports lawn.", imagePath: "/images/gallery/gal18.jpg" },
-  { id: "gal12", title: "Outdoor Lawn & Learning Mats", category: "Annual Sports Day", caption: "Outdoor play on giant alphabet and solar system floor mats.", imagePath: "/images/gallery/gal12.jpg" },
-  { id: "gal24", title: "Sunshine Square Teaching Team", category: "Indoor Montessori Classroom", caption: "Our dedicated educators gathered together at the Rajarhat campus.", imagePath: "/images/gallery/gal24.jpg" },
+  { id: "gal15", title: "Montessori Wooden Puzzles & Guides", category: "Montessori Materials", caption: "Children working with wooden peg puzzles, geometric solids, and guides.", imagePath: "/images/gallery/gal15.webp" },
+  { id: "gal13", title: "Prepared Classroom & Child-Scaled Shelves", category: "Indoor Montessori Classroom", caption: "Chalkboards, low shelves, and child-sized tables ready for morning work.", imagePath: "/images/gallery/gal13.webp" },
+  { id: "gal16", title: "Early Numeracy 1–10 Sequencing", category: "Montessori Materials", caption: "Sequencing number cards 1 to 10 at the red Montessori table.", imagePath: "/images/gallery/gal16.webp" },
+  { id: "gal22", title: "Morning Circle on Color Wheel Mat", category: "Indoor Montessori Classroom", caption: "Children seated in a circle with guides and abacus shelves behind.", imagePath: "/images/gallery/gal22.webp" },
+  { id: "gal20", title: "Market Place Practical Life Role-Play", category: "Montessori Materials", caption: "Practicing counting, weighing, and social courtesy at Market Place.", imagePath: "/images/gallery/gal20.webp" },
+  { id: "gal2", title: "Indoor Activity & Play Room", category: "Indoor Montessori Classroom", caption: "Bright indoor movement studio with playhouse, slide, and crawl tunnel.", imagePath: "/images/gallery/gal2.webp" },
+  { id: "gal14", title: "Soft Seating & Indoor Discovery", category: "Indoor Montessori Classroom", caption: "Inviting play structures and colorful soft cubes for gross motor play.", imagePath: "/images/gallery/gal14.webp" },
+  { id: "gal19", title: "Classroom & Play Studio Overview", category: "Indoor Montessori Classroom", caption: "Dual view of our prepared learning shelves and indoor activity zone.", imagePath: "/images/gallery/gal19.webp" },
+  { id: "gal11", title: "Basanta Utsav Flower Holi", category: "Cultural Celebrations", caption: "Children celebrating spring with joyful marigold flower petals.", imagePath: "/images/gallery/gal11.webp" },
+  { id: "gal1", title: "Durga Puja Festive Dress-Up", category: "Cultural Celebrations", caption: "Young learners dressed in traditional attire for festive storytelling.", imagePath: "/images/gallery/gal1.webp" },
+  { id: "gal21", title: "Janmashtami Peacock Headband Circle", category: "Cultural Celebrations", caption: "Children seated on the alphabet mat wearing handmade headbands.", imagePath: "/images/gallery/gal21.webp" },
+  { id: "gal17", title: "Jungle & Nature Costume Day", category: "Cultural Celebrations", caption: "Creative animal and nature headpieces celebrating wildlife.", imagePath: "/images/gallery/gal17.webp" },
+  { id: "gal8", title: "Annual Day Stage Presentation", category: "Cultural Celebrations", caption: "Children performing confidently on stage at Annual Day.", imagePath: "/images/gallery/gal8.webp" },
+  { id: "gal9", title: "Starlight Stage Dance", category: "Cultural Celebrations", caption: "Musical movement with star wands during Annual Day.", imagePath: "/images/gallery/gal9.webp" },
+  { id: "gal10", title: "Annual Day Dance Ensemble", category: "Cultural Celebrations", caption: "Joyful group choreography on the Annual Day stage.", imagePath: "/images/gallery/gal10.webp" },
+  { id: "gal23", title: "Teachers' Day Chalkboard Keepsake", category: "Cultural Celebrations", caption: "Handcrafted 'Teachers Are Angels!' keepsake from our families.", imagePath: "/images/gallery/gal23.webp" },
+  { id: "gal3", title: "Annual Sports Day Track Start", category: "Annual Sports Day", caption: "Young runners lining up under the Sunshine Square Sports banner.", imagePath: "/images/gallery/gal3.webp" },
+  { id: "gal4", title: "Sprint Race with Guides", category: "Annual Sports Day", caption: "Children sprinting across the field toward encouraging teachers.", imagePath: "/images/gallery/gal4.webp" },
+  { id: "gal5", title: "Sunflower March Past", category: "Annual Sports Day", caption: "Marching together with handmade sunflower props.", imagePath: "/images/gallery/gal5.webp" },
+  { id: "gal6", title: "Sports Day Medal Ceremony", category: "Annual Sports Day", caption: "Celebrating effort and sportsmanship on the podium.", imagePath: "/images/gallery/gal6.webp" },
+  { id: "gal7", title: "Colorful Umbrella Drill Display", category: "Annual Sports Day", caption: "Coordinated outdoor drill with decorated umbrellas.", imagePath: "/images/gallery/gal7.webp" },
+  { id: "gal18", title: "Pom-Pom Cheer & Warm-Up", category: "Annual Sports Day", caption: "Energetic warm-up routine on the sports lawn.", imagePath: "/images/gallery/gal18.webp" },
+  { id: "gal12", title: "Outdoor Lawn & Learning Mats", category: "Annual Sports Day", caption: "Outdoor play on giant alphabet and solar system floor mats.", imagePath: "/images/gallery/gal12.webp" },
+  { id: "gal24", title: "Sunshine Square Teaching Team", category: "Indoor Montessori Classroom", caption: "Our dedicated educators gathered together at the Rajarhat campus.", imagePath: "/images/gallery/gal24.webp" },
 ];
 
 export const GALLERY_ITEMS: GalleryItem[] = RAW_GALLERY_ITEMS.map((item) => ({

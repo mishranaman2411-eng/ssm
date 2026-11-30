@@ -177,6 +177,7 @@ export default function GalleryPage() {
                     src={item.imagePath}
                     alt={item.title}
                     loading={idx < 6 ? "eager" : "lazy"}
+                    decoding="async"
                     className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <span className="absolute right-3 top-3 flex h-9 w-9 items-center justify-center rounded-full bg-[#FBF9F3]/95 text-[#182924] shadow-sm opacity-0 transition-opacity group-hover:opacity-100">
@@ -229,6 +230,7 @@ export default function GalleryPage() {
               <img
                 src={activeItem.imagePath}
                 alt={activeItem.title}
+                decoding="async"
                 className="max-h-[72vh] w-auto object-contain"
               />
 

@@ -70,6 +70,7 @@ export function Navbar() {
           <img
             src={SCHOOL_IMAGES.logo}
             alt={`${SCHOOL_INFO.name} Logo`}
+            decoding="async"
             className="h-11 w-auto object-contain transition-transform duration-200 group-hover:scale-105"
           />
           <div className="flex flex-col">

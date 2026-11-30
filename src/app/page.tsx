@@ -26,6 +26,8 @@ export default function HomePage() {
                 <img
                   src={SCHOOL_IMAGES.aboutHighlight}
                   alt="Morning circle at Sunshine Square Montessori"
+                  loading="lazy"
+                  decoding="async"
                   className="h-full w-full object-cover"
                 />
               </div>

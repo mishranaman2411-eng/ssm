@@ -18,6 +18,8 @@ export function Footer() {
                 <img
                   src={SCHOOL_IMAGES.logo}
                   alt={`${SCHOOL_INFO.name} Logo`}
+                  loading="lazy"
+                  decoding="async"
                   className="h-12 w-auto rounded-xl bg-[#FBF9F3] p-1.5 object-contain"
                 />
                 <div>

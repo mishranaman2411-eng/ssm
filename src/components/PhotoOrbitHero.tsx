@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import React, { useEffect, useRef } from "react";
 import Link from "next/link";
@@ -7,20 +7,20 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { ADMISSION_GOOGLE_FORM_URL, SCHOOL_INFO, withBasePath } from "@/data/schoolData";
 
 const ORBIT_PHOTOS = [
-  { id: "o1", src: withBasePath("/images/gallery/gal15.jpg"), alt: "Montessori wooden puzzles and guides" },
-  { id: "o2", src: withBasePath("/images/gallery/gal13.jpg"), alt: "Prepared Montessori classroom" },
-  { id: "o3", src: withBasePath("/images/gallery/gal16.jpg"), alt: "Early numeracy 1 to 10 sequencing" },
-  { id: "o4", src: withBasePath("/images/gallery/gal22.jpg"), alt: "Morning circle on the mat" },
-  { id: "o5", src: withBasePath("/images/gallery/gal20.jpg"), alt: "Market place role-play" },
-  { id: "o6", src: withBasePath("/images/gallery/gal2.jpg"), alt: "Indoor activity and play studio" },
-  { id: "o7", src: withBasePath("/images/gallery/gal11.jpg"), alt: "Basanta Utsav flower celebration" },
-  { id: "o8", src: withBasePath("/images/gallery/gal1.jpg"), alt: "Cultural celebration dress-up" },
-  { id: "o9", src: withBasePath("/images/gallery/gal5.jpg"), alt: "Annual Sports Day sunflower march" },
-  { id: "o10", src: withBasePath("/images/gallery/gal14.jpg"), alt: "Indoor discovery studio" },
-  { id: "o11", src: withBasePath("/images/gallery/gal3.jpg"), alt: "Annual Sports Day track start" },
-  { id: "o12", src: withBasePath("/images/gallery/gal6.jpg"), alt: "Sports Day medal ceremony" },
-  { id: "o13", src: withBasePath("/images/gallery/gal18.jpg"), alt: "Pom-pom warm-up on the lawn" },
-  { id: "o14", src: withBasePath("/images/gallery/gal21.jpg"), alt: "Janmashtami circle on the mat" },
+  { id: "o1", src: withBasePath("/images/gallery/gal15.webp"), alt: "Montessori wooden puzzles and guides" },
+  { id: "o2", src: withBasePath("/images/gallery/gal13.webp"), alt: "Prepared Montessori classroom" },
+  { id: "o3", src: withBasePath("/images/gallery/gal16.webp"), alt: "Early numeracy 1 to 10 sequencing" },
+  { id: "o4", src: withBasePath("/images/gallery/gal22.webp"), alt: "Morning circle on the mat" },
+  { id: "o5", src: withBasePath("/images/gallery/gal20.webp"), alt: "Market place role-play" },
+  { id: "o6", src: withBasePath("/images/gallery/gal2.webp"), alt: "Indoor activity and play studio" },
+  { id: "o7", src: withBasePath("/images/gallery/gal11.webp"), alt: "Basanta Utsav flower celebration" },
+  { id: "o8", src: withBasePath("/images/gallery/gal1.webp"), alt: "Cultural celebration dress-up" },
+  { id: "o9", src: withBasePath("/images/gallery/gal5.webp"), alt: "Annual Sports Day sunflower march" },
+  { id: "o10", src: withBasePath("/images/gallery/gal14.webp"), alt: "Indoor discovery studio" },
+  { id: "o11", src: withBasePath("/images/gallery/gal3.webp"), alt: "Annual Sports Day track start" },
+  { id: "o12", src: withBasePath("/images/gallery/gal6.webp"), alt: "Sports Day medal ceremony" },
+  { id: "o13", src: withBasePath("/images/gallery/gal18.webp"), alt: "Pom-pom warm-up on the lawn" },
+  { id: "o14", src: withBasePath("/images/gallery/gal21.webp"), alt: "Janmashtami circle on the mat" },
 ];
 
 // True = letter sits IN FRONT of the orbiting ring (z-20); False = behind (z-0)
@@ -169,6 +169,7 @@ export function PhotoOrbitHero() {
                       src={item.src}
                       alt={item.alt}
                       loading="eager"
+                      decoding="async"
                       className="h-full w-full rounded-[10px] sm:rounded-xl object-cover"
                     />
                   </figure>
